@@ -1,3 +1,11 @@
+Used to enjoy this whole thing more before the industry pivoted to slop and self-inflicted skill issue. 
+
+- 😄 Pronouns: he/they
+- 🔭 I’m currently trying to focus on making games in PICO-8
+- 🌱 I’m constantly forgetting and relearning PICO-8 Lua, JS, Python
+- 📫 How to reach me: if you know, you know; else don't;
+- 💬 Ask me about historical fencing, or my fav Glup Shittos
+
 <!--
 **sirchras/sirchras** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
